@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://dk5j7kx6nrbi8"]
+
+[ext_resource type="Script" uid="uid://c04060gexkdrd" path="res://codigo/main_scene.gd" id="1_ygnxw"]
+[ext_resource type="PackedScene" uid="uid://beukfsghbjrmy" path="res://escenas/gui_y_menús/menu_de_inicio.tscn" id="2_w5dth"]
+
+[node name="main_scene" type="Node" unique_id=1938276442]
+script = ExtResource("1_ygnxw")
+menu_principal = ExtResource("2_w5dth")

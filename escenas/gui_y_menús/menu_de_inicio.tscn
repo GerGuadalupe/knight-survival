@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://beukfsghbjrmy"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_6ords"]
+font_size = 85
+shadow_size = 13
+shadow_color = Color(0, 0, 0, 0.3137255)
+
+[node name="menu de inicio" type="Control" unique_id=2001604743]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=360379170]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.4296875
+anchor_top = 0.4691358
+anchor_right = 0.5946181
+anchor_bottom = 0.7669753
+offset_bottom = 3.0517578e-05
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=352588122]
+layout_mode = 2
+text = "Start"
+
+[node name="Label" type="Label" parent="." unique_id=480230727]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 156.0
+grow_horizontal = 2
+text = "Knight Survival"
+label_settings = SubResource("LabelSettings_6ords")
+horizontal_alignment = 1
+vertical_alignment = 1
